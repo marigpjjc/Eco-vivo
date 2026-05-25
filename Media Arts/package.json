@@ -1,0 +1,15 @@
+{
+  "name": "ecovivo",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@imgly/background-removal-node": "^1.4.5",
+    "heic-convert": "^2.1.0",
+    "sharp": "^0.34.5"
+  }
+}
